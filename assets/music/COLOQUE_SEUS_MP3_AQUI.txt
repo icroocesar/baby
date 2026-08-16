@@ -1,0 +1,8 @@
+COLOQUE AQUI OS SEUS ARQUIVOS MP3
+Exemplos:
+- mirrors.mp3
+- perfect.mp3
+- a-thousand-years.mp3
+- nossa-musica.mp3
+
+Depois configure os nomes em js/script.js.
