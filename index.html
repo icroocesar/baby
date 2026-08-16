@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090a">
+  <meta name="description" content="Nosso álbum — uma playlist feita de momentos, fotos e lembranças.">
+  <title>Nosso Álbum ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-disc"><span>♥</span></div>
+    <p>carregando nossa história...</p>
+  </div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-dot"></span>NOSSA HISTORICA</div>
+    <button class="top-heart" id="topHeart" aria-label="Coração">♡</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow">UMA PLAYLIST FEITA DE MOMENTOS</div>
+        <h1>Yasmin<span>&</span> icaro </h1>
+        <p class="hero-subtitle">Algumas histórias merecem ser ouvidas até a eternidade.</p>
+
+        <div class="album-card">
+          <div class="cover-wrap">
+            <img src="assets/photos/foto3.jpeg" alt="Foto do casal" class="album-cover">
+          </div>
+          <div class="album-meta">
+            <span class="mini-label">MUSICAS QUE ME LEMBRAM VOCÊ</span>
+            <strong>Uma história em músicas</strong>
+            <span>Bichuru· Edição especial</span>
+          </div>
+        </div>
+
+        <button class="primary-btn" id="startBtn">
+          <span class="play-icon">▶</span>
+          COMEÇAR NOSSA HISTÓRIA
+        </button>
+      </div>
+    </section>
+
+    <section class="section intro reveal" id="trilha">
+      <div class="section-heading">
+        <span class="eyebrow">01 · A TRILHA SONORA</span>
+        <h2>Se nós fossemos um álbum,<br><em>essas seriam nossas musicas.</em></h2>
+      </div>
+
+      <div class="tracks">
+        <button class="track active" data-track="0">
+          <span class="track-number">01</span>
+          <span class="track-cover"><img src="assets/photos/foto3.jpeg" alt=""></span>
+          <span class="track-info"><b>Mirrors</b><small>Justin Timberlake</small></span>
+          <span class="track-quote">"Você é a melhor parte dos meus dias, a pessoa que faz tudo parecer mais bonito."</span>
+          <span class="track-play">▶</span>
+        </button>
+        <button class="track" data-track="1">
+          <span class="track-number">02</span>
+          <span class="track-cover"><img src="assets/photos/foto2.jpeg" alt=""></span>
+          <span class="track-info"><b></b>Best Part<small>H.E.R ft Daniel Ceaser</small></span>
+          <span class="track-quote">“Você fez perfeita aquilo que eu nem sabia que procurava.”</span>
+          <span class="track-play">▶</span>
+        </button>
+        <button class="track" data-track="2">
+          <span class="track-number">03</span>
+          <span class="track-cover"><img src="assets/photos/foto4.jpeg" alt=""></span>
+          <span class="track-info"><b>Me encontra</b>Charlie Brown Jr<small></small></span>
+          <span class="track-quote">"Me encontra ou deixa eu te encontrar"</span>
+          <span class="track-play">▶</span>
+        </button>
+        <button class="track" data-track="3">
+          <span class="track-number">04</span>
+          <span class="track-cover"><img src="assets/photos/foto7.jpeg" alt=""></span>
+          <span class="track-info"><b>Goo Goo Dolls</b><small>Iris</small></span>
+          <span class="track-quote">"Entre todas as pessoas do mundo, foi em você que eu encontrei um lugar para ser eu mesmo."</span>
+          <span class="track-play">▶</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal" id="fotos">
+      <div class="section-heading centered">
+        <span class="eyebrow">02 · NOSSO ÁLBUM</span>
+        <h2>Momentos que eu<br><em>guardaria para sempre.</em></h2>
+        <p>Porque às vezes uma foto consegue dizer tudo aquilo que as palavras não conseguem.</p>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo photo-a" data-caption="Talvez eu não soubesse naquele momento, mas estava vivendo uma lembrança que eu gostaria de guardar para sempre.">
+          <img src="assets/photos/foto1.jpeg" alt="Momento do casal" loading="lazy">
+          <figcaption>um daqueles momentos que eu nunca quero esquecer</figcaption>
+        </figure>
+        <figure class="photo photo-b" data-caption="Seu sorriso, seu jeito e a paz de estar perto de você.">
+          <img src="assets/photos/foto2.jpeg" alt="Foto do casal" loading="lazy">
+          <figcaption>você deixa até os dias comuns mais bonitos</figcaption>
+        </figure>
+        <figure class="photo photo-c" data-caption="Nós dois, do nosso jeito. E eu não mudaria isso por nada.">
+          <img src="assets/photos/foto3.jpeg" alt="Casal em preto e branco" loading="lazy">
+          <figcaption>nós, do nosso jeito</figcaption>
+        </figure>
+        <figure class="photo photo-d" data-caption="Uma foto simples, mas com uma história que só nós dois conhecemos.">
+          <img src="assets/photos/foto4.jpeg" alt="Foto do casal" loading="lazy">
+          <figcaption>mais uma memória para nossa coleção</figcaption>
+        </figure>
+        <figure class="photo photo-e" data-caption="Alguns dos nossos momentos favoritos não precisam de explicação.">
+          <img src="assets/photos/foto5.jpeg" alt="Foto do casal" loading="lazy">
+          <figcaption>e ainda temos tantas para viver</figcaption>
+        </figure>
+        <figure class="photo photo-f" data-caption="Entre risadas, abraços e momentos aleatórios, é aqui que eu gosto de estar: com você.">
+          <img src="assets/photos/foto6.jpeg" alt="Momento divertido" loading="lazy">
+          <figcaption>até os momentos mais bobos viram lembranças</figcaption>
+        </figure>
+        <figure class="photo photo-g" data-caption="A nossa história também é feita dessas pequenas coisas que só nós entendemos.">
+          <img src="assets/photos/foto7.jpeg" alt="Foto do casal" loading="lazy">
+          <figcaption>uma história feita de pequenos momentos</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section timeline-section reveal" id="historia">
+      <div class="section-heading">
+        <span class="eyebrow">03 · NOSSA HISTÓRIA</span>
+        <h2>De um momento<br><em>para uma vida inteira.</em></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot">01</div>
+          <div class="timeline-content">
+            <span>O começo</span>
+            <h3>Onde tudo começou.</h3>
+            <p>Entre conversas e pequenos momentos, começou uma história que nenhum de nós esperava viver. Éramos apenas dois jovens, sem imaginar que, naquele começo tão simples e inesperado, estávamos dando os primeiros passos de uma história que, oito anos depois, ainda estamos escrevendo juntos.</p>
+          </div>
+          <img src="assets/photos/foto7.jpeg" alt="Foto do casal">
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot">02</div>
+          <div class="timeline-content">
+            <span>Os momentos</span>
+            <h3>Vieram as lembranças.</h3>
+            <p>Vieram as risadas, as brincadeiras, as piadas sem sentido, as situações que só nós achávamos engraçadas e todos aqueles momentos simples que acabavam se tornando especiais. Vieram também os abraços, as fotos e as lembranças que, quando olho para trás, ainda conseguem me fazer sorrir. E foi em meio a tantos momentos engraçados e espontâneos que comecei a perceber que estar com você era diferente.</p>
+          </div>
+          <img src="assets/photos/foto6.jpeg" alt="Momento divertido do casal">
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot">03</div>
+          <div class="timeline-content">
+            <span>Hoje</span>
+            <h3>E eu ainda escolheria você.</h3>
+            <p>Depois de tudo que vivemos, eu olho para você e penso que, entre tantos caminhos que a vida poderia ter nos levado, eu ainda escolheria o nosso. Porque foi nesse caminho, com todos os momentos bons, as dificuldades, as risadas e as lembranças, que construímos quem somos hoje. E, se pudesse voltar ao começo de tudo, escolheria você mais uma vez.</p>
+          </div>
+          <img src="assets/photos/foto1.jpeg" alt="Foto atual do casal">
+        </article>
+      </div>
+    </section>
+
+    <section class="section counter-section reveal" id="contador">
+      <div class="counter-card">
+        <span class="eyebrow">04 · O TEMPO</span>
+        <h2>Quanto tempo de <em>nós?</em></h2>
+        <p class="counter-sub">A data do namoro ainda precisa ser configurada no arquivo <code>js/script.js</code>.</p>
+        <div class="counter" id="counter">
+          <div><strong id="years">—</strong><span>anos</span></div>
+          <div><strong id="months">—</strong><span>meses</span></div>
+          <div><strong id="days">—</strong><span>dias</span></div>
+          <div><strong id="hours">—</strong><span>horas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section reveal" id="carta">
+      <div class="letter-glow"></div>
+      <div class="letter">
+        <span class="eyebrow">05 · PARA VOCÊ</span>
+        <h2>Uma carta que<br><em>não cabe em uma música.</em></h2>
+
+        <div class="letter-text">
+          <p>Se alguém tivesse contado para nós, lá no começo, que chegaríamos até aqui, talvez nenhum dos dois acreditasse.</p>
+
+<p>Porque a nossa história começou quando ninguém estava esperando. Éramos apenas dois adolescentes, vivendo nossas vidas, sem imaginar que, no meio de tantos caminhos possíveis, um dia encontraríamos um ao outro.</p>
+
+<p>No começo, talvez nem soubéssemos exatamente onde aquilo iria chegar. Éramos jovens demais para entender o tamanho do que estava começando. Mas, mesmo sem saber, começamos a construir alguma coisa que, oito anos depois, continua sendo uma das partes mais importantes das nossas vidas.</p>
+
+<p>O tempo passou. Nós crescemos, mudamos, aprendemos, erramos, acertamos e descobrimos tantas coisas juntos. Aquelas duas pessoas que começaram essa história já não são mais as mesmas. E talvez essa seja uma das coisas mais bonitas sobre nós: <strong>crescemos juntos sem deixar de escolher um ao outro.</strong></p>
+
+<p>Ao longo desses oito anos, tivemos momentos incríveis, dias difíceis, risadas, conversas, abraços, sonhos e tantos pequenos momentos que talvez parecessem insignificantes para qualquer outra pessoa, mas que para mim se tornaram parte da nossa história.</p>
+
+<p>E olhando para trás, eu percebo que não foram apenas os grandes acontecimentos que fizeram esses oito anos serem especiais. Foram os detalhes. As mensagens, as brincadeiras, os olhares, os momentos em que simplesmente estar ao seu lado já era suficiente.</p>
+
+<p>Hoje, quando penso em nós, não penso apenas em tudo o que já vivemos. Penso principalmente em tudo o que ainda podemos viver.</p>
+
+<p>Porque ainda estamos escrevendo a nossa história.</p>
+
+<p><strong>Uma história que começou quando ninguém esperava, quando éramos apenas dois adolescentes, e que hoje já tem oito anos de capítulos.</strong></p>
+
+<p>E eu não quero que essa história tenha um final. Quero continuar escrevendo com você. Quero conhecer novas versões de nós, realizar sonhos ao seu lado, criar novas lembranças, enfrentar os dias difíceis e comemorar cada conquista que a vida nos permitir.</p>
+
+<p>Talvez a gente ainda não saiba exatamente onde essa história vai chegar. Mas, depois de oito anos, existe uma coisa que eu sei: entre tantas possibilidades que a vida poderia ter escolhido para nós, eu sou muito feliz por ela ter colocado você no meu caminho.</p>
+
+<p>Se eu pudesse voltar para aquele começo, quando éramos apenas dois adolescentes sem imaginar tudo o que viria pela frente, eu escolheria você novamente.</p>
+
+<p><strong>E escolheria você em todos os capítulos que ainda estão por vir.</strong></p>
+
+<p>Feliz aniversário de namoro, meu amor. ❤️</p>
+
+<p>Obrigado por ter começado essa história comigo, por ter crescido ao meu lado e por continuar aqui enquanto tentamos, juntos, escrever o nosso futuro.</p>
+
+<p>Oito anos já fazem parte da nossa história.</p>
+
+<p><strong>Mas eu ainda quero viver todos os próximos capítulos com você.</strong></p>
+
+<p class="signature">Eu te amo.<br><span>bichuru doido</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section reveal" id="final">
+      <div class="final-image"><img src="assets/photos/foto3.jpeg" alt="Nossa foto"></div>
+      <div class="final-overlay"></div>
+      <div class="final-content">
+        <span>FIM DA PLAYLIST</span>
+        <h2>Essa playlist<br><em>ainda não terminou.</em></h2>
+        <p>Porque ainda temos muitas músicas para viver.</p>
+        <button class="primary-btn" id="restartBtn"><span class="play-icon">↻</span> RECOMEÇAR NOSSA HISTÓRIA</button>
+        <small>Próximo capítulo: nós. 💍?</small>
+      </div>
+    </section>
+  </main>
+
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose">×</button>
+    <button class="modal-prev" id="modalPrev">‹</button>
+    <div class="modal-inner">
+      <img id="modalImage" src="" alt="">
+      <p id="modalCaption"></p>
+    </div>
+    <button class="modal-next" id="modalNext">›</button>
+  </div>
+
+  <div class="music-player" id="musicPlayer">
+    <div class="now-playing">
+      <img id="playerCover" src="assets/photos/foto3.jpeg" alt="">
+      <div>
+        <b id="playerTitle">Nossa playlist</b>
+        <span id="playerArtist">Eu & Você</span>
+      </div>
+    </div>
+    <div class="player-controls">
+      <button id="prevTrack" aria-label="Anterior">⏮</button>
+      <button class="player-main" id="playPause" aria-label="Tocar">▶</button>
+      <button id="nextTrack" aria-label="Próxima">⏭</button>
+    </div>
+    <div class="progress-area">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="progress" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+    <audio id="audio"></audio>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
